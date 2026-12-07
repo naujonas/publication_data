@@ -22,7 +22,7 @@ Version locked to a specific commit for reproducibility.
 ---
 
 ### 2026 – Prematurity, Ventilation, and Recovery: Fetal Lung Epithelial Cell Monolayer Dysfunction Caused by Positive Pressure Gradients
-Status: In preparation
+Status: Submitted
 
 Location:
 `/publications/2026_FDLE_Monolayer_Positive_Pressure`
