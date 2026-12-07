@@ -29,6 +29,14 @@ Location:
 
 ---
 
+### 2026 – Persistent cell-free lesions in fetal distal lung epithelium after static transepithelial pressure
+Status: Submitted
+
+Location:
+`/publications/2026_FDLE_RLE_Lesions_and_Migration_After_Pressure`
+
+---
+
 ## License
 
 Unless otherwise specified:
